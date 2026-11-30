@@ -6,6 +6,8 @@
 
 - README: LinkedIn link in the author footer (21 Nov 2026).
 - README: Related projects added to the section navigation (22 Nov 2026).
+- README: back-to-top link above the author footer (23 Nov 2026).
+- docs: back-to-README link at the top of data-dictionary and formula-reference (24 Nov 2026).
 
 ## v1.0 — 8 Oct 2026
 
