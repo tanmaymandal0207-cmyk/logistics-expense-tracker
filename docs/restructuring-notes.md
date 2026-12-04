@@ -1,5 +1,7 @@
 # Restructuring notes
 
+[← Back to README](../README.md)
+
 How each original sheet maps to the clean layer, what was wrong with it, and how the result was validated.
 Counts refer to the full dataset. Example values are from the anonymised sample.
 
